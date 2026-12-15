@@ -1,0 +1,12 @@
+{
+  "$schema": "https://unpkg.com/wrangler@4/config-schema.json",
+  "name": "transdoc",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "preview_urls": false,
+  "routes": [{ "pattern": "transdoc.atusy.net", "custom_domain": true }],
+  "assets": {
+    "directory": "./docs",
+    "not_found_handling": "404-page"
+  }
+}

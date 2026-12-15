@@ -8,3 +8,5 @@
 ^README\.Rmd$
 ^cran-comments\.md$
 ^CRAN-RELEASE$
+^wrangler\.jsonc$
+^\.wrangler$
